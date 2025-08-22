@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Momentix – TickTick Stopwatch</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="container" role="main" aria-label="Momentix Stopwatch">
+    <h1>⏱ Momentix</h1>
+
+    <div class="time" aria-live="polite" aria-atomic="true">
+      <span id="minutes">00</span>:
+      <span id="seconds">00</span>:
+      <span id="milliseconds">00</span>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn" aria-label="Start">Start</button>
+      <button id="pauseBtn" aria-label="Pause">Pause</button>
+      <button id="resetBtn" aria-label="Reset">Reset</button>
+      <button id="lapBtn" aria-label="Add Lap">Lap</button>
+      <button id="soundBtn" aria-pressed="true" aria-label="Toggle Sound">🔊 Sound</button>
+    </div>
+
+    <section class="laps-area">
+      <h2>Laps</h2>
+      <ul id="laps" aria-live="polite"></ul>
+    </section>
+
+    <p class="hint">
+      Shortcuts: <kbd>Space</kbd> Start/Pause • <kbd>L</kbd> Lap • <kbd>R</kbd> Reset • <kbd>M</kbd> Mute
+    </p>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
